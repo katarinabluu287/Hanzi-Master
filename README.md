@@ -30,3 +30,9 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Nguồn dữ liệu từ điển
+
+Ứng dụng sử dụng dữ liệu từ điển Trung–Việt **CVDICT**:
+- Nguồn: [ph0ngp/CVDICT](https://github.com/ph0ngp/CVDICT)
+- Giấy phép: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Ghi chú: Dữ liệu được giữ nguyên nội dung gốc (`public/data/cvdict.txt`) và phân tích cục bộ trên trình duyệt (IndexedDB) để tra cứu offline.
